@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 미사용 / 큰 생성 이미지
+assets/Gemini_Generated_Image_*.png
+
+# 제3자 폰트 — 라이선스 확인 전까지 공개 저장소에서 제외
+# (없으면 게임은 기본 sans-serif 폰트로 자동 폴백)
+assets/pfstardust.ttf
+
+# 로컬 개발 임시
+_idletest.html
+*.b64.txt

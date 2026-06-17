@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<title>뚝딱! 도깨비 견습생</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="960" height="540"></canvas></div>
+<script>
+// 개발 중 캐시 방지: JS를 매 로드마다 새 버전으로 불러옴 (브라우저가 옛 코드를 들고 있지 않게)
+(function () {
+  var v = Date.now();
+  var files = ['engine', 'sprites', 'levels', 'story', 'player', 'enemies', 'boss', 'main'];
+  for (var i = 0; i < files.length; i++) {
+    document.write('<script src="js/' + files[i] + '.js?v=' + v + '"><\/script>');
+  }
+})();
+</script>
+</body>
+</html>
